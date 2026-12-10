@@ -8,21 +8,24 @@ Creé el área de UX de N5 Now y construí MOB, el sistema de diseño que hoy es
 
 ```css
 :root {
-  --rol:     "Product Design Lead";
-  --sistema: "MOB · 62 componentes en el repo de desarrollo";
-  --alcance: "6 bancos · 3 países en producción";
-  --método:  "el sistema codificado en herramientas de prototipado con IA";
+  --sistemas:     tokens → semántica → especificación → componentes;
+  --librería:     MUI → shadcn;
+  --código:       Storybook en el repo de desarrollo, 196 casos de uso documentados;
+  --plataformas:  una capa de tokens compartida · web, escritorio, iOS, Android;
+  --prototipado:  HTML, CSS y JS navegables, con handoff a desarrollo;
+  --ia:           Claude Code · skills que codifican el sistema de diseño;
+  --stack:        Figma, Storybook, Git, Vercel, v0, Lovable, Figma Make;
 }
 ```
 
-**Cómo uso GitHub**
+**Cómo trabajo**
 
-- El sistema de diseño vive en el repositorio, como fuente de verdad para desarrollo.
-- Prototipo en HTML y CSS con Claude Code: un prototipo de escritorio se adapta a iOS y Android en un par de horas.
-- Mi portfolio es un sitio estático versionado acá. Cada decisión de diseño quedó en un commit.
+- Llevé el sistema de MUI a shadcn. Separé la especificación de la implementación, definí el cambio de librería y lo acordé con el equipo de front.
+- El sistema vive en el repositorio de desarrollo, al lado del código, con Storybook como referencia compartida entre diseño y front.
+- Codifiqué el sistema en skills de Claude Code que generan prototipos navegables. Cada componente sale mapeado a su base, variante y props para el handoff.
 
 [gonzalofasce.com](https://gonzalofasce.com) · [LinkedIn](https://www.linkedin.com/in/gonzalo-fasce/) · geefedesign@gmail.com
 
 ---
 
-**EN** · Product Design Lead based in Buenos Aires. I created the UX practice at N5 Now and built MOB, the design system that is now the company standard across 6 banks in Latin America. Its 62 components live in the engineering repository. I prototype in HTML and CSS with Claude Code, and this profile holds my portfolio, versioned commit by commit. [gonzalofasce.com (EN)](https://www.gonzalofasce.com/index-en.html)
+**EN** · Product Design Lead based in Buenos Aires. I created the UX practice at N5 Now and built MOB, the design system that is now the company standard across 6 banks in Latin America. I moved it from MUI to shadcn, it lives in the engineering repository with its own Storybook, and I encoded it into Claude Code skills that generate navigable prototypes mapped to base, variant and props for handoff. [gonzalofasce.com (EN)](https://www.gonzalofasce.com/index-en.html)
